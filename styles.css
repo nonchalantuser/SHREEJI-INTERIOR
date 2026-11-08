@@ -695,15 +695,14 @@ section:nth-child(even) { background:var(--clr-bg-off); }
 }
 .certs-header { margin-bottom: 3rem; }
 .certs-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
   justify-content: center;
 }
 .cert-card {
   position: relative;
-  width: 370px;
-  max-width: 100%;
+  width: 100%;
   border-radius: 16px;
   overflow: hidden;
   box-shadow: 0 8px 32px rgba(0,0,0,0.18);
@@ -711,6 +710,8 @@ section:nth-child(even) { background:var(--clr-bg-off); }
   cursor: pointer;
   border: 2px solid transparent;
   background: var(--clr-surface);
+  display: flex;
+  flex-direction: column;
 }
 .cert-card:hover {
   transform: translateY(-8px) scale(1.015);
@@ -722,9 +723,11 @@ section:nth-child(even) { background:var(--clr-bg-off); }
   overflow: hidden;
   border-radius: 14px 14px 0 0;
   cursor: zoom-in;
+  aspect-ratio: 4 / 3;
 }
 .cert-img {
   width: 100%;
+  height: 100%;
   display: block;
   object-fit: cover;
 }
@@ -768,6 +771,7 @@ section:nth-child(even) { background:var(--clr-bg-off); }
   padding: 1rem 1.25rem;
   background: var(--clr-surface);
   border-top: 2px solid var(--clr-accent);
+  margin-top: auto;
 }
 .cert-brand {
   font-weight: 700;
@@ -1266,6 +1270,13 @@ section:nth-child(even) { background:var(--clr-bg-off); }
 
   .gallery-grid { grid-template-columns:repeat(2, 1fr); grid-auto-rows:220px; gap:1rem; }
 
+  .certs-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    max-width: 780px;
+    margin: 0 auto;
+  }
+
   .footer-inner { flex-direction:column; align-items:center; text-align:center; }
   .footer-links { justify-content:center; }
 }
@@ -1325,7 +1336,7 @@ section:nth-child(even) { background:var(--clr-bg-off); }
 
   /* ── Certificates ── */
   .certs-header { margin-bottom:2rem; }
-  .certs-grid { gap:1.25rem; }
+  .certs-grid { grid-template-columns: 1fr; gap:1.25rem; }
   .cert-card { width:100%; max-width:360px; margin:0 auto; border-radius:12px; }
 
   /* ── Leadership / About Us ── */
