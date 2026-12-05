@@ -1356,6 +1356,9 @@ section:nth-child(even) { background:var(--clr-bg-off); }
 
   .product-grid { grid-template-columns:repeat(2,1fr); }
 
+  #services { padding:4.5rem 0; }
+  .turnkey-editorial { max-width:700px; }
+
   .client-ref-grid { grid-template-columns:repeat(3,1fr); }
   .client-ref-card:nth-child(5n) { border-right:1px solid var(--clr-border); }
   .client-ref-card:nth-child(3n) { border-right:none; }
@@ -1427,12 +1430,12 @@ section:nth-child(even) { background:var(--clr-bg-off); }
   .why-grid { grid-template-columns:1fr; }
 
   /* ── Services ── */
-  .turnkey-eyebrow { margin-bottom:0.75rem; font-size:0.6875rem; }
+  .turnkey-eyebrow { margin-bottom:0.75rem; font-size:0.65rem; letter-spacing:0.16em; line-height:1.5; }
   .turnkey-divider { margin-bottom:1.25rem; }
-  .turnkey-statement { font-size:0.9375rem; line-height:1.8; }
-  .turnkey-disciplines { gap:0.5rem; margin-top:1.5rem; }
-  .turnkey-disciplines li { font-size:0.72rem; padding:0.4rem 0.85rem; }
-  .turnkey-cta { margin-top:1.5rem; font-size:0.75rem; }
+  .turnkey-statement { font-size:0.9375rem; line-height:1.75; }
+  .turnkey-disciplines { gap:0.45rem; margin-top:1.5rem; }
+  .turnkey-disciplines li { font-size:0.75rem; padding:0.42rem 0.85rem; }
+  .turnkey-cta { margin-top:1.35rem; font-size:0.75rem; min-height:44px; }
 
   /* ── Certificates ── */
   .certs-header { margin-bottom:2rem; }
@@ -1486,6 +1489,8 @@ section:nth-child(even) { background:var(--clr-bg-off); }
   .hero-title { font-size:clamp(1.625rem,7.5vw,2.125rem); }
   .hero-sub { font-size:0.84375rem; }
   .container { padding:0 1rem; }
+  .turnkey-statement { font-size:0.875rem; line-height:1.72; }
+  .turnkey-disciplines li { font-size:0.71875rem; padding:0.38rem 0.75rem; }
   .gallery-grid { grid-auto-rows:210px; }
   .gallery-item { height:210px; }
 }
@@ -1502,6 +1507,8 @@ section:nth-child(even) { background:var(--clr-bg-off); }
   .gallery-grid { grid-auto-rows:190px; }
   .gallery-item { height:190px; }
   .btn-primary, .btn-glass { font-size:0.8125rem; padding:0.75rem 1rem; }
+  .turnkey-eyebrow { font-size:0.625rem; letter-spacing:0.12em; }
+  .turnkey-disciplines li { font-size:0.6875rem; padding:0.35rem 0.68rem; }
 }
 
 /* ============================================================
