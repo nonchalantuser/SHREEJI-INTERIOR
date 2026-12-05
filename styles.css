@@ -687,80 +687,40 @@ section:nth-child(even) { background:var(--clr-bg-off); }
 }
 
 /* ============================================================
-   SERVICES — PRODUCT SUPPLYING & TURNKEY CONTRACTING
+   SERVICES — TURNKEY CONTRACTING (EDITORIAL STATEMENT)
    ============================================================ */
 #services {
-  background: var(--clr-bg-off);
+  background: var(--clr-white);
   padding: 5.5rem 0;
   border-top: 1px solid var(--clr-border);
+  border-bottom: 1px solid var(--clr-border);
 }
-.services-header { margin-bottom: 3rem; }
-.services-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
-  align-items: stretch;
+.turnkey-editorial {
+  max-width: 840px;
+  margin: 0 auto;
+  text-align: center;
 }
-.service-card {
-  background: var(--clr-white);
-  border: 1px solid var(--clr-border);
-  border-radius: 14px;
-  padding: 2rem 1.75rem;
-  box-shadow: var(--shadow-card);
-  transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease), border-color var(--dur) var(--ease);
-  display: flex;
-  flex-direction: column;
-}
-.service-card:hover {
-  transform: translateY(-5px);
-  box-shadow: var(--shadow-lg);
-  border-color: var(--clr-accent);
-}
-.service-card-top {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 1.25rem;
-}
-.service-icon-wrap {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
-  background: var(--clr-bg-off);
-  border: 1px solid rgba(184, 148, 90, 0.28);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--clr-accent);
-  transition: background var(--dur) var(--ease), color var(--dur) var(--ease), border-color var(--dur) var(--ease);
-}
-.service-icon-wrap svg {
-  width: 22px;
-  height: 22px;
-}
-.service-card:hover .service-icon-wrap {
-  background: var(--clr-primary-dark);
-  border-color: var(--clr-primary-dark);
-  color: var(--clr-accent-light);
-}
-.service-num {
-  font-family: var(--font-serif);
-  font-size: 1.125rem;
+.turnkey-eyebrow {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
   font-weight: 500;
-  color: var(--clr-text-muted);
-  letter-spacing: 0.04em;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: #B49F8A;
+  margin-bottom: 1.35rem;
 }
-.service-title {
-  font-size: 1.25rem;
-  font-weight: 500;
-  color: var(--clr-text);
-  margin-bottom: 0.65rem;
-}
-.service-desc {
-  font-size: 0.875rem;
-  color: var(--clr-text-light);
-  line-height: 1.65;
+.turnkey-statement {
+  font-family: var(--font-sans);
+  font-size: clamp(1rem, 1.45vw, 1.1875rem);
+  font-weight: 300;
+  line-height: 1.9;
+  color: #7E7771;
   margin: 0;
+}
+.turnkey-highlight {
+  color: var(--clr-accent);
+  font-weight: 400;
 }
 
 /* ============================================================
@@ -1340,7 +1300,6 @@ section:nth-child(even) { background:var(--clr-bg-off); }
   .about-contact-wrap { grid-template-columns:1fr; gap:3rem; }
 
   .product-grid { grid-template-columns:repeat(2,1fr); }
-  .services-grid { grid-template-columns:repeat(2,1fr); }
 
   .client-ref-grid { grid-template-columns:repeat(3,1fr); }
   .client-ref-card:nth-child(5n) { border-right:1px solid var(--clr-border); }
@@ -1413,11 +1372,8 @@ section:nth-child(even) { background:var(--clr-bg-off); }
   .why-grid { grid-template-columns:1fr; }
 
   /* ── Services ── */
-  .services-header { margin-bottom:2rem; }
-  .services-grid { grid-template-columns:1fr; gap:1rem; }
-  .service-card { padding:1.5rem 1.25rem; border-radius:12px; }
-  .service-title { font-size:1.125rem; }
-  .service-desc { font-size:0.8125rem; }
+  .turnkey-eyebrow { margin-bottom:1rem; }
+  .turnkey-statement { font-size:0.9375rem; line-height:1.8; }
 
   /* ── Certificates ── */
   .certs-header { margin-bottom:2rem; }
