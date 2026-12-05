@@ -687,6 +687,83 @@ section:nth-child(even) { background:var(--clr-bg-off); }
 }
 
 /* ============================================================
+   SERVICES — PRODUCT SUPPLYING & TURNKEY CONTRACTING
+   ============================================================ */
+#services {
+  background: var(--clr-bg-off);
+  padding: 5.5rem 0;
+  border-top: 1px solid var(--clr-border);
+}
+.services-header { margin-bottom: 3rem; }
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  align-items: stretch;
+}
+.service-card {
+  background: var(--clr-white);
+  border: 1px solid var(--clr-border);
+  border-radius: 14px;
+  padding: 2rem 1.75rem;
+  box-shadow: var(--shadow-card);
+  transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease), border-color var(--dur) var(--ease);
+  display: flex;
+  flex-direction: column;
+}
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--clr-accent);
+}
+.service-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+.service-icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--clr-bg-off);
+  border: 1px solid rgba(184, 148, 90, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--clr-accent);
+  transition: background var(--dur) var(--ease), color var(--dur) var(--ease), border-color var(--dur) var(--ease);
+}
+.service-icon-wrap svg {
+  width: 22px;
+  height: 22px;
+}
+.service-card:hover .service-icon-wrap {
+  background: var(--clr-primary-dark);
+  border-color: var(--clr-primary-dark);
+  color: var(--clr-accent-light);
+}
+.service-num {
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: var(--clr-text-muted);
+  letter-spacing: 0.04em;
+}
+.service-title {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--clr-text);
+  margin-bottom: 0.65rem;
+}
+.service-desc {
+  font-size: 0.875rem;
+  color: var(--clr-text-light);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* ============================================================
    CERTIFICATES
    ============================================================ */
 #certificates {
@@ -1263,6 +1340,7 @@ section:nth-child(even) { background:var(--clr-bg-off); }
   .about-contact-wrap { grid-template-columns:1fr; gap:3rem; }
 
   .product-grid { grid-template-columns:repeat(2,1fr); }
+  .services-grid { grid-template-columns:repeat(2,1fr); }
 
   .client-ref-grid { grid-template-columns:repeat(3,1fr); }
   .client-ref-card:nth-child(5n) { border-right:1px solid var(--clr-border); }
@@ -1296,7 +1374,7 @@ section:nth-child(even) { background:var(--clr-bg-off); }
 
   /* ── Mobile Section Paddings & Separation ── */
   #hero { padding: 4.5rem 0 3rem; }
-  #products, #certificates, #about, #clients, #testimonials, #contact {
+  #products, #services, #certificates, #about, #clients, #testimonials, #contact {
     padding: 3.25rem 0;
     margin-top: 0;
   }
@@ -1333,6 +1411,13 @@ section:nth-child(even) { background:var(--clr-bg-off); }
   .brand-chip { height:44px; padding:0.2rem 0.4rem; border-radius:6px; }
   .brand-chip img { max-height:34px; max-width:90%; }
   .why-grid { grid-template-columns:1fr; }
+
+  /* ── Services ── */
+  .services-header { margin-bottom:2rem; }
+  .services-grid { grid-template-columns:1fr; gap:1rem; }
+  .service-card { padding:1.5rem 1.25rem; border-radius:12px; }
+  .service-title { font-size:1.125rem; }
+  .service-desc { font-size:0.8125rem; }
 
   /* ── Certificates ── */
   .certs-header { margin-bottom:2rem; }
