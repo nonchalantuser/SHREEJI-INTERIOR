@@ -687,98 +687,6 @@ section:nth-child(even) { background:var(--clr-bg-off); }
 }
 
 /* ============================================================
-   SERVICES — TURNKEY CONTRACTING (EDITORIAL STATEMENT)
-   ============================================================ */
-#services {
-  background: var(--clr-white);
-  padding: 6rem 0;
-  border-top: 1px solid var(--clr-border);
-  border-bottom: 1px solid var(--clr-border);
-}
-.turnkey-editorial {
-  max-width: 860px;
-  margin-inline: auto;
-  text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-.turnkey-eyebrow {
-  display: block;
-  font-family: var(--font-sans);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.24em;
-  text-transform: uppercase;
-  color: #B49F8A;
-  margin-bottom: 1rem;
-}
-.turnkey-divider {
-  width: 48px;
-  height: 1.5px;
-  background: linear-gradient(90deg, transparent, var(--clr-accent), transparent);
-  margin: 0 auto 1.75rem;
-}
-.turnkey-statement {
-  font-family: var(--font-sans);
-  font-size: clamp(1rem, 1.45vw, 1.1875rem);
-  font-weight: 300;
-  line-height: 1.9;
-  color: #7E7771;
-  margin: 0 auto;
-  text-align: center;
-}
-.turnkey-highlight {
-  color: var(--clr-accent);
-  font-weight: 500;
-}
-.turnkey-disciplines {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.625rem;
-  margin-top: 2.25rem;
-  padding: 0;
-  list-style: none;
-}
-.turnkey-disciplines li {
-  font-family: var(--font-sans);
-  font-size: 0.78rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
-  color: var(--clr-primary-dark);
-  background: var(--clr-bg);
-  border: 1px solid rgba(184, 148, 90, 0.28);
-  border-radius: 999px;
-  padding: 0.45rem 1.05rem;
-  transition: border-color var(--dur) var(--ease), background var(--dur) var(--ease), transform var(--dur) var(--ease);
-}
-.turnkey-disciplines li:hover {
-  border-color: var(--clr-accent);
-  background: var(--clr-bg-off);
-  transform: translateY(-2px);
-}
-.turnkey-cta {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  margin-top: 2rem;
-  font-family: var(--font-sans);
-  font-size: 0.8125rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--clr-primary-dark);
-  border-bottom: 1.5px solid var(--clr-accent);
-  padding-bottom: 0.25rem;
-  transition: color var(--dur) var(--ease), gap var(--dur) var(--ease);
-}
-.turnkey-cta:hover {
-  color: var(--clr-accent);
-  gap: 0.75rem;
-}
-
-/* ============================================================
    CERTIFICATES
    ============================================================ */
 #certificates {
@@ -1356,9 +1264,6 @@ section:nth-child(even) { background:var(--clr-bg-off); }
 
   .product-grid { grid-template-columns:repeat(2,1fr); }
 
-  #services { padding:4.5rem 0; }
-  .turnkey-editorial { max-width:700px; }
-
   .client-ref-grid { grid-template-columns:repeat(3,1fr); }
   .client-ref-card:nth-child(5n) { border-right:1px solid var(--clr-border); }
   .client-ref-card:nth-child(3n) { border-right:none; }
@@ -1391,7 +1296,7 @@ section:nth-child(even) { background:var(--clr-bg-off); }
 
   /* ── Mobile Section Paddings & Separation ── */
   #hero { padding: 4.5rem 0 3rem; }
-  #products, #services, #certificates, #about, #clients, #testimonials, #contact {
+  #products, #certificates, #about, #clients, #testimonials, #contact {
     padding: 3.25rem 0;
     margin-top: 0;
   }
@@ -1428,14 +1333,6 @@ section:nth-child(even) { background:var(--clr-bg-off); }
   .brand-chip { height:44px; padding:0.2rem 0.4rem; border-radius:6px; }
   .brand-chip img { max-height:34px; max-width:90%; }
   .why-grid { grid-template-columns:1fr; }
-
-  /* ── Services ── */
-  .turnkey-eyebrow { margin-bottom:0.75rem; font-size:0.65rem; letter-spacing:0.16em; line-height:1.5; }
-  .turnkey-divider { margin-bottom:1.25rem; }
-  .turnkey-statement { font-size:0.9375rem; line-height:1.75; }
-  .turnkey-disciplines { gap:0.45rem; margin-top:1.5rem; }
-  .turnkey-disciplines li { font-size:0.75rem; padding:0.42rem 0.85rem; }
-  .turnkey-cta { margin-top:1.35rem; font-size:0.75rem; min-height:44px; }
 
   /* ── Certificates ── */
   .certs-header { margin-bottom:2rem; }
@@ -1489,8 +1386,6 @@ section:nth-child(even) { background:var(--clr-bg-off); }
   .hero-title { font-size:clamp(1.625rem,7.5vw,2.125rem); }
   .hero-sub { font-size:0.84375rem; }
   .container { padding:0 1rem; }
-  .turnkey-statement { font-size:0.875rem; line-height:1.72; }
-  .turnkey-disciplines li { font-size:0.71875rem; padding:0.38rem 0.75rem; }
   .gallery-grid { grid-auto-rows:210px; }
   .gallery-item { height:210px; }
 }
@@ -1507,8 +1402,6 @@ section:nth-child(even) { background:var(--clr-bg-off); }
   .gallery-grid { grid-auto-rows:190px; }
   .gallery-item { height:190px; }
   .btn-primary, .btn-glass { font-size:0.8125rem; padding:0.75rem 1rem; }
-  .turnkey-eyebrow { font-size:0.625rem; letter-spacing:0.12em; }
-  .turnkey-disciplines li { font-size:0.6875rem; padding:0.35rem 0.68rem; }
 }
 
 /* ============================================================
